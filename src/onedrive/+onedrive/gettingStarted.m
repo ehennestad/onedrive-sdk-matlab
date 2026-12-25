@@ -20,6 +20,8 @@ function gettingStarted()
     
     % Display available functions
     fprintf('Available functions:\n');
+    fprintf('  - onedrive.setAppRegistration\n');
+    fprintf('  - onedrive.Client (login, logout, listFolder, downloadFile, uploadFile)\n');
     fprintf('  - onedrive.toolboxdir\n');
     fprintf('  - onedrive.toolboxversion\n');
     fprintf('  - onedrive.gettingStarted\n\n');
