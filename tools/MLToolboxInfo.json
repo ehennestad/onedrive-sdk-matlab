@@ -1,0 +1,16 @@
+{
+    "Namespace" : "onedrive",
+    "RootFilesToPackage": ["LICENSE"],
+    "MltbxFileName": "onedrive-sdk-matlab",
+    "ToolboxOptions": {
+        "Identifier": "687450d1-548b-4a93-b15a-b8f81d851992",
+        "ToolboxName": "OneDrive SDK for MATLAB",
+        "AuthorName": "Eivind Hennestad",
+        "AuthorEmail": "ehennestad@gmail.com",
+        "AuthorCompany": "",
+        "Summary": "Unofficial OneDrive SDK for MATLAB, built on Microsoft Graph",
+        "Description": "Log in to OneDrive from MATLAB and list, upload and download files through the Microsoft Graph API.",
+        "MinimumMatlabRelease": "R2021a",
+        "MaximumMatlabRelease": ""
+    }
+}
